@@ -1,6 +1,5 @@
-- Download the **latest** release at https://github.com/psygreg/autoinstall_linux/releases
-
 ### With GUI
+- Download the **latest** release at https://github.com/psygreg/autoinstall_linux/releases
 - Navigate to your Downloads folder with the file explorer of your choice, right-click *autoinstall.sh* and go to Properties
 - Mark it as executable like shown
 
@@ -9,4 +8,4 @@
 - Close the Properties window and right-click it again, then choose "Run as program" - or "Run in Konsole" if using KDE
 
 ### From Terminal
-`cd ~/Downloads && chmod +x autoinstall.sh && bash autoinstall.sh`
+`git clone https://github.com/psygreg/autoinstall_linux && cd autoinstall_linux && chmod +x autoinstall.sh && bash autoinstall.sh`
