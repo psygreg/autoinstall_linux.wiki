@@ -1,4 +1,4 @@
-# This program will install a set of applications according to your needs. Currently, there are:
+### This program will install a set of applications according to your needs. Currently, there are:
 
 **Basic**: intended for basic users, a.k.a preparing Linux for your less tech savvy family members.
 
